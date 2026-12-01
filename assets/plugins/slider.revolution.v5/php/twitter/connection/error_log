@@ -1,0 +1,2 @@
+[06-May-2017 11:47:22 UTC] PHP Fatal error:  Class 'TwitterPhp\Connection\Base' not found in /home/kepi_usr/public_html/assets/plugins/slider.revolution.v5/php/twitter/connection/Application.php on line 7
+[06-May-2017 11:47:23 UTC] PHP Fatal error:  Class 'TwitterPhp\Connection\Base' not found in /home/kepi_usr/public_html/assets/plugins/slider.revolution.v5/php/twitter/connection/User.php on line 5
