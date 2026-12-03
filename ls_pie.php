@@ -104,7 +104,7 @@
             <ul class="pull-right nomargin list-inline mobile-block">
                 <li><a href="#">Empresa Española</a></li>
                 <li>&bull;</li>
-                <li><a href="#">Politica de privacidad</a></li>
+                <li><a href="politica-privacidad.php">Política de privacidad</a></li>
             </ul>
             &copy; <?php echo date("Y"); ?> - Todos los derechos reservados.
         </div>
