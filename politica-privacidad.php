@@ -49,7 +49,6 @@ require_once('libreria.php');
                             <li>Nuestro CIF / NIF: <strong>B57306300</strong></li>
                             <li>Nuestra actividad principal: <strong>Otras actividades</strong></li>
                             <li>Nuestra dirección: <strong>c\ Golfo de Almería 12,1º2ª, 07007 - Palma de Mallorca (Balears (Illes))</strong></li>
-                            <li>Nuestro teléfono de contacto: <strong><a href="tel:+34653437781">653 43 77 81</a></strong></li>
                             <li>Nuestra dirección de correo electrónico de contacto: <strong><a href="mailto:ssb@kepi.es">ssb@kepi.es</a></strong></li>
                             <li>Nuestra página web: <strong><a href="https://www.kepisistemas.com/">https://www.kepisistemas.com/</a></strong></li>
                         </ul>

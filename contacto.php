@@ -76,7 +76,6 @@ require_once('libreria.php');
                     <p class="size-18">Concertamos una visita y nos expone su proyecto ó necesidad sin compromiso.</p>
 
                     <ul class="list-unstyled size-20">
-                        <li class="margin-bottom-10"><i class="fa fa-phone"></i> <strong>Teléfono:</strong> <a href="tel:+34653437781">653 43 77 81</a></li>
                         <li><i class="fa fa-envelope"></i> <strong>E-mail:</strong> <a href="mailto:ssb@kepi.es">ssb@kepi.es</a></li>
                     </ul>
 

@@ -552,7 +552,6 @@ require_once('libreria.php');
 
                 <div class="col-md-4 col-sm-12 font-lato margin-bottom-30"><!-- left text -->
                     <h3 class="font-lato margin-bottom-20">Contacte con nosotros</h3>
-                    <h3 class="margin-bottom-10"><i class="fa fa-phone"></i> <strong><a href="tel:+34653437781">653 43 77 81</a></strong></h3>
                     <h3 class="nomargin"><i class="fa fa-envelope"></i> <strong><a href="mailto:ssb@kepi.es">ssb@kepi.es</a></strong></h3>
                 </div>
                 <div class="col-md-8 col-sm-12 font-lato"><!-- right text -->
