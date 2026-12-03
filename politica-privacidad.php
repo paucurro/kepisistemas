@@ -5,6 +5,7 @@ require_once('libreria.php');
 <html lang="es">
 <head>
     <meta charset="utf-8"/>
+    <link rel="icon" href="favicon.ico" type="image/x-icon"/>
     <title>Política de privacidad - Kepi Sistemas</title>
     <meta name="description" content="Política de privacidad de KEPI SISTEMAS SL"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
